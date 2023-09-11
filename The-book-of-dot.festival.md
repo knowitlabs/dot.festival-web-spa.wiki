@@ -480,16 +480,6 @@ The company that is on the receiving end of the supplier invoices can vary. When
 
 This discussion must be made before contracts are signed and purchases are made.
 
-Invoice details, Knowit in Sweden;
-
-| **Company: **         | **Knowit AB **                                                                                                                         |
-| --------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
-| Address:              | Box 3383                                                                                                                               |
-| Postal code and city: | 103 68 STOCKHOLM                                                                                                                       |
-| Organization number:  | 556391-0354                                                                                                                            |
-| Contact person:       | Joakim Pilborg, if it is about hotel invoices connected to a contract, otherwise to respective committee member that orders something. |
-| Message:              | **`dot.festival`** 20XX, or similar                                                                                                    |
-
 ## Participant invoicing
 
 Normally, invoicing of the participant fee is handled by the Knowit company that also has the contract with the hotel- and conference facility. This means that it is handled by the company that external suppliers send invoices to (this can be photos, printing for merch, restaurants, etc).
