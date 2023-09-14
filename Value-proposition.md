@@ -1,10 +1,10 @@
-# \***\*`dot.festival`** 2024\*\*: Connecting the Cross-Disciplinary Dots Between Knowit Employees
+# **`dot.festival`**: Connecting the Cross-Disciplinary Dots Between Knowit Employees
 
 > Unlocking Synergy, Elevating Expertise, Celebrating a Decade of Excellence
 
 Join us for the 10th edition of the annual **`dot.festival`** in the picturesque city of Oslo, Norway, as we bring together the brightest minds and talents from Knowit's Nordic, German, and Polish teams. At **`dot.festival`,** we are more than just IT consultants; we are the architects of innovation, design, and collaboration.
 
-## Why Attend **`dot.festival`** 2024?
+## Why Attend **`dot.festival`**?
 
 - **Multi-Disciplinary Insights**: Immerse yourself in a rich tapestry of talks and workshops spanning development (backend and frontend), graphic design, interaction design, service design, and soft skills. Explore the full spectrum of our cross-disciplinary expertise under one roof.
 - **A Decade of Excellence**: Celebrate with us as we mark our 10th anniversary. Experience a decade's worth of knowledge, growth, and innovation distilled into two unforgettable days.
@@ -14,9 +14,9 @@ Join us for the 10th edition of the annual **`dot.festival`** in the picturesque
 - **Cultural Exchange**: Experience the unique blend of Nordic, German, Polish, and Norwegian cultures in one of Europe's most vibrant cities. Explore Oslo's rich history and stunning landscapes during your stay.
 - **Community Building**: Strengthen the bonds within the Knowit family. Share your experiences, challenges, and triumphs with colleagues who understand your journey.
 
-Join us at **`dot.festival`** 2024 and connect the dots that unlock innovation, collaboration, and growth. Together, we will shape the future of IT consulting.
+Join us at **`dot.festival`** and connect the dots that unlock innovation, collaboration, and growth. Together, we will shape the future of IT consulting.
 
-## Why **`dot.festival`** 2024 is a Strategic Investment for Knowit:
+## Why **`dot.festival`** is a Strategic Investment for Knowit:
 
 - **Elevated Competitive Edge**: **`dot.festival`** isn't just an event; it's a strategic investment in Knowit's competitiveness. By fostering cross-disciplinary expertise and innovation, our consultants become agile problem solvers, ready to tackle the most complex client challenges. This enhanced expertise positions Knowit as a trusted partner in the ever-evolving tech landscape.
 - **Client-Centric Solutions**: Our multi-disciplinary approach at **`dot.festival`** equips consultants with a holistic understanding of client needs. This leads to the creation of client-centric solutions that resonate with our partners, resulting in increased client satisfaction, repeat business, and long-term partnerships.
