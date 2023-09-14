@@ -2,7 +2,7 @@
 
 > Unlocking Synergy, Elevating Expertise, Celebrating a Decade of Excellence
 
-Join us for the 10th edition of the annual `dot.festival` in the picturesque city of Oslo, Norway, as we bring together the brightest minds and talents from Knowit's Nordic, German, and Polish teams. At "`dot.festival`," we are more than just IT consultants; we are the architects of innovation, design, and collaboration.
+Join us for the 10th edition of the annual `dot.festival` in the picturesque city of Oslo, Norway, as we bring together the brightest minds and talents from Knowit's Nordic, German, and Polish teams. At `dot.festival`, we are more than just IT consultants; we are the architects of innovation, design, and collaboration.
 
 ## Why Attend `dot.festival` 2023?
 
