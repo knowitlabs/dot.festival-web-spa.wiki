@@ -16,3 +16,10 @@ The word "Summit" was added quite undramatically; its use may have been inspired
 | 2021     | 12 & 13 Nov    | Scandic Continental, Stockholm     | N/A          | 3900 SEK                   | 125              |
 | 2023     | 3 & 4 Feb      | Pressen, Copenhagen                | N/A          | 3200 DKK                   | 194              |
 | 2024     | 31 May & 1 Jun | Rebel, Oslo                        |              | 5000 NOK                   |                  |
+
+
+## Videos from previous conferences
+
+[![previous conference](http://img.youtube.com/vi/1Ndv_arppTA/0.jpg)](http://www.youtube.com/watch?v=1Ndv_arppTA "Previous conference")
+[![previous conference](http://img.youtube.com/vi/rLl5a8JWjDs/0.jpg)](http://www.youtube.com/watch?v=rLl5a8JWjDs "Previous conference")
+[![previous conference](http://img.youtube.com/vi/0BvVNkHdQUo/0.jpg)](http://www.youtube.com/watch?v=0BvVNkHdQUo "Previous conference")
