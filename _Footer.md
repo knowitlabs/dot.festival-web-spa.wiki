@@ -1,4 +1,7 @@
-![logo-white-small](https://github.com/knowitlabs/dot.festival-web-spa/assets/1714029/015711e9-4038-4202-b8af-58cfee5e46f1)
+
+![knowit-logo-white-small](https://github.com/knowitlabs/dot.festival-web-spa/assets/1714029/d247446c-1e3b-4034-9b31-a09cf2fa5b45)
+
+**`dot.festival`** is an internal conference for Knowit employees.
 
 ---------
 
