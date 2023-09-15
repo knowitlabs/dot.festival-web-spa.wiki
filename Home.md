@@ -1,3 +1,5 @@
+# The Book of **`dot.festival`**
+
 This document serves two purposes; firstly, to explain what **`dot.festival`** is and secondly to describe how the conference is planned and executed from the beginning to the end.
 
 This document should be perceived as an internal asset and is aimed towards the people involved in planning **`dot.festival`**.
