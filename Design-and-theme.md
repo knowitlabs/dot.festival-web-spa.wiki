@@ -1,0 +1,1 @@
+We try to find a graphic designer early on in the planning process. It is ideal if the designer comes from the same city as the hosting city, and if they can be involved in the committee in its initial stages. If possible, we try to find a theme that can be related/tied to the city/country the conference is held in. However, the design could practically be anything.
