@@ -38,7 +38,7 @@ Join us at **`dot.festival`** and connect the dots that unlock innovation, colla
 - **Strategic Planning**: **`dot.festival`** isn't just about the present; it's about shaping our future. Management will have exclusive access to strategic insights and trends, helping inform long-term business plans and ensuring Knowit remains at the forefront of the industry.
 
 
-[![image](https://github.com/knowitlabs/dot.festival-web-spa/assets/1714029/47e3978d-29d2-4645-8b6b-14a0bf047d18)](https://knowit.sharepoint.com/teams/kds/_layouts/15/stream.aspx?id=%2Fteams%2Fkds%2FShared%20Documents%2F2023%20%2D%20Video%2FKDS%20%2D%20Knowit%20Developer%20Summit%202023%20%2D%20Copenhagen%20%2D%20long%20version%2Emp4&referrer=OneDriveForBusiness&referrerScenario=OpenFile)
+[![image](https://github.com/knowitlabs/dot.festival-web-spa/assets/1714029/47e3978d-29d2-4645-8b6b-14a0bf047d18)](https://www.youtube.com/watch?v=1Ndv_arppTA)
 
 > As both attendee and speaker I found the event very rewarding. The fact that I was constantly annoyed by having to choose between several
 > interesting tracks speaks to the good mix of knowledge being presented. Excellent work.
