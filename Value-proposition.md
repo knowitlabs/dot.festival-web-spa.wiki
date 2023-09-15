@@ -37,6 +37,9 @@ Join us at **`dot.festival`** and connect the dots that unlock innovation, colla
 - **ROI Measurement**: Our commitment to data-driven decision-making extends to **`dot.festival`**. We'll provide comprehensive ROI measurement, tracking how insights gained at the conference directly translate into increased sales, client satisfaction, and project efficiency.
 - **Strategic Planning**: **`dot.festival`** isn't just about the present; it's about shaping our future. Management will have exclusive access to strategic insights and trends, helping inform long-term business plans and ensuring Knowit remains at the forefront of the industry.
 
-> As both attendee and speaker I found the event very rewarding. The fact that I was constantly annoyed by having to choose between several interesting tracks speaks to the good mix of knowledge being presented. Excellent work. - _Rickard Westberg_
+> As both attendee and speaker I found the event very rewarding. The fact that I was constantly annoyed by having to choose between several
+> interesting tracks speaks to the good mix of knowledge being presented. Excellent work.
+> 
+> &mdash; _Rickard Westberg_
 
 By investing in **`dot.festival`**, Knowit secures its position as a leader in IT consulting, drives sales growth, nurtures talent, and solidifies its reputation as a forward-thinking organization. It's not just a conference; it's a catalyst for sustainable success.
