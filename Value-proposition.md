@@ -4,6 +4,8 @@
 
 Join us for the 10th edition of the annual **`dot.festival`** in the picturesque city of Oslo, Norway, as we bring together the brightest minds and talents from Knowit's Nordic, German, and Polish teams. At **`dot.festival`,** we are more than just IT consultants; we are the architects of innovation, design, and collaboration.
 
+![IMG_0529](https://github.com/knowitlabs/dot.festival-web-spa/assets/1714029/020e35c4-33bf-4b97-b37b-71f8d39e7c8f)
+
 ## Why Attend **`dot.festival`**?
 
 - **Multi-Disciplinary Insights**: Immerse yourself in a rich tapestry of talks and workshops spanning development (backend and frontend), graphic design, interaction design, service design, and soft skills. Explore the full spectrum of our cross-disciplinary expertise under one roof.
@@ -17,6 +19,8 @@ Join us for the 10th edition of the annual **`dot.festival`** in the picturesque
 Join us at **`dot.festival`** and connect the dots that unlock innovation, collaboration, and growth. Together, we will shape the future of IT consulting.
 
 ## Why **`dot.festival`** is a Strategic Investment for Knowit
+
+![KDS2023-704071](https://github.com/knowitlabs/dot.festival-web-spa/assets/1714029/0bc3a1fd-a097-44d5-9ef0-17203a5373f5)
 
 - **Elevated Competitive Edge**: **`dot.festival`** isn't just an event; it's a strategic investment in Knowit's competitiveness. By fostering cross-disciplinary expertise and innovation, our consultants become agile problem solvers, ready to tackle the most complex client challenges. This enhanced expertise positions Knowit as a trusted partner in the ever-evolving tech landscape.
 - **Client-Centric Solutions**: Our multi-disciplinary approach at **`dot.festival`** equips consultants with a holistic understanding of client needs. This leads to the creation of client-centric solutions that resonate with our partners, resulting in increased client satisfaction, repeat business, and long-term partnerships.
