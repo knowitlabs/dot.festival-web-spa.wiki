@@ -8,7 +8,10 @@ Join us for the 10th edition of the annual **`dot.festival`** in the picturesque
 
 ## Why Attend **`dot.festival`**?
 
-> For us at Knowit, The conference is perhaps the most important event of the year. Not only does it contribute to employees learning new technology, it also preserves a company culture appealing to developers. Simply put I think the conference is quite unusual of its kind. - _Christer "crippe" Alm_
+> For us at Knowit, The conference is perhaps the most important event of the year. Not only does it contribute to employees learning new 
+> technology, it also preserves a company culture appealing to developers. Simply put I think the conference is quite unusual of its kind. 
+>
+> - _Christer "crippe" Alm_
 
 - **Multi-Disciplinary Insights**: Immerse yourself in a rich tapestry of talks and workshops spanning development (backend and frontend), graphic design, interaction design, service design, and soft skills. Explore the full spectrum of our cross-disciplinary expertise under one roof.
 - **A Decade of Excellence**: Celebrate with us as we mark our 10th anniversary. Experience a decade's worth of knowledge, growth, and innovation distilled into two unforgettable days.
