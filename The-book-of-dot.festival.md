@@ -1,5 +1,3 @@
-![logo](https://github.com/knowitlabs/dot.festival-web-spa/assets/1714029/9b6710fe-8740-4d6b-a563-df64d74745ca)
-
 This document serves two purposes; firstly, to explain what **`dot.festival`** is and secondly to describe how the conference is planned and executed from the beginning to the end.
 
 This document should be perceived as an internal asset and is aimed towards the people involved in planning **`dot.festival`**.
