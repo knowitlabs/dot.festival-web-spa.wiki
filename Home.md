@@ -10,6 +10,8 @@ Processes change, previously obvious things come into new perspectives, and ther
 
 Update the document so carefully that after reading it through, you should be able to organize **`dot.festival`** without prior knowledge.
 
+![KDS2023-704555](https://github.com/knowitlabs/dot.festival-web-spa/assets/1714029/870db4ab-ae03-4f76-b9fd-d1408bf21c04)
+
 ## What is **`dot.festival`**?
 
 **`dot.festival`** is the Knowit's internal conference. We arrange and plan it, we are its speakers and we make up for its audience. In short, it is organized for us, by us
