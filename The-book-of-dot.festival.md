@@ -1,3 +1,5 @@
+# The Book of **`dot.festival`**
+
 This document serves two purposes; firstly, to explain what **`dot.festival`** is and secondly to describe how the conference is planned and executed from the beginning to the end.
 
 This document should be perceived as an internal asset and is aimed towards the people involved in planning **`dot.festival`**.
@@ -10,7 +12,7 @@ Update the document so carefully that after reading it through, you should be ab
 
 ## What is **`dot.festival`**?
 
-**`dot.festival`** is the Knowit’s internal conference. We arrange and plan it, we are its speakers and we make up for its audience. In short, it is organized for us, by us
+**`dot.festival`** is the Knowit's internal conference. We arrange and plan it, we are its speakers and we make up for its audience. In short, it is organized for us, by us
 
 The ambition is for **`dot.festival`** to be held annually along with hosting it in various locations. The conferences usually begins on a Friday during midday and proceeds until Saturday evening. But this can change from year to year.
 
@@ -256,11 +258,11 @@ To clarify, we make our own budget. In other words, if the costs end up at 600 0
 
 When the contract with the hotel is signed, there will be a rather calm period. There might be a question occasionally regarding changing furniture etc.
 
-**Keep track of last day to cancel**
+#### Keep track of last day to cancel
 
 It is crucial to keep track of the last day to cancel the entire conference with no additional fees. If there are too few participants that registered to the event in comparison with the participant amount in the set budget, and the date is around the corner, discuss with the supporter/main manager to get instructions on what to do and to decide the next step.
 
-**The days following up to the conference**
+#### The days following up to the conference
 
 The days following up to the conference become increasingly intense. Here are things that usually are communicated. Some only once, others more as a reoccurring status-check:
 
@@ -283,9 +285,9 @@ The Friday evening dinner is one of the most appreciated **`dot.festival`**-acti
 
 A few years ago, there was a Knowit-CEO-meeting in Oslo. Instead of concluding the night with a common dinner for everyone, smaller groups went out to different restaurants in the city. This turned out to be a very appreciated way of spending time and getting to know each other. Us in the committee liked this idea and since then the same concept has been used for **`dot.festival`**.
 
-### What makes it so appreciated is that it is more intimate, and you get to know some colleagues better. Furthermore, you get the opportunity to see the city you are in, a bit more.
+> What makes it so appreciated is that it is more intimate, and you get to know some colleagues better. Furthermore, you get the opportunity to see the city you are in, a bit more.
 
-### Here are some things to consider and prepare for:
+### Here are some things to consider and prepare for
 
 1. Set a budget for what food and drinks should cost per person. This is done in relation to the planning of the main budget.
 2. The groups must be around 8 people
@@ -303,10 +305,10 @@ The handling of groups is complicated and requires a tool like excel to be manag
 2. Strive after having at least two women in a group and not having only one woman in a group (we have received feedback about this before).
 3. Choose one person that is familiar with the city/area to be responsible for the dinner group. This is synched in advance.
 4. Determine who can pay the bill if the restaurant does not allow invoicing. It does not necessarily have to be the person responsible for the dinner group.
-5. Take the participants diet-preference and allergies into consideration. Don’t place a seafood-allergic person in a popular seafood-restaurant.
+5. Take the participants diet-preference and allergies into consideration. Don't place a seafood-allergic person in a popular seafood-restaurant.
 6. After taking all the points above into consideration, it would be nice if it is possible to make sure that the groups are well mixed - with people from different countries and different companies.
 
-**At the conference facility**
+#### At the conference facility
 
 The advantage of planning the dinner at the hotel is that it requires minimal administration from the committee.
 
@@ -319,13 +321,13 @@ Here are some things to consider and to prepare for:
 
 ## Design and theme
 
-We try to find a graphic designer early on in the planning process. It is ideal if the designer comes from the same city as the hosting city, and if they can be involved in the committee in its initial stages. If possible, we try to find a theme that can be related/tied to the city/country the conference is held in. However, the design could practically be anything as long as it is adapted to developers (see [geeky](https://www.urbandictionary.com/define.php?term=Geeky)), and that we follow our own [brand book](https://www.knowit.se/brandbook/introduction/).
+We try to find a graphic designer early on in the planning process. It is ideal if the designer comes from the same city as the hosting city, and if they can be involved in the committee in its initial stages. If possible, we try to find a theme that can be related/tied to the city/country the conference is held in. However, the design could practically be anything.
 
 ## Merchandise and profile products
 
 Posters and name tags are examples of things we must have at the conference. There are also other promotional items that encourages acknowledging **`dot.festival`** and Knowit.
 
-## Here is a list of items that are relevant:
+## Here is a list of items that are relevant
 
 ### T-Shirt
 
@@ -365,21 +367,19 @@ If there is budget for it, we create decals that for example could be stuck to c
 
 ### Role-ups and posters
 
-Normally, Knowit’s PR-department lets us borrow display products. They must be booked in time. However, this depends on how much material the local Knowit office already has.
+Normally, Knowit's PR-department lets us borrow display products. They must be booked in time. However, this depends on how much material the local Knowit office already has.
 
 ## Mail dispatching
 
 Sending emails is an important part of the conference. Two of our mails are dispatched to a greater part of Knowit and this is the PR-departments responsibility. Here it is important to ensure that is reaches at least three of four business areas, but preferably to the entire Knowit group at the same time.
 
-> **There is no such thing as being too clear when communicating with our participants. Be conscious about that they are from different countries, have different native languages and that they work at different knowit offices. In some cases, the culture differs a lot. Do not overlook anything and be as clear as possible.**
+> There is no such thing as being too clear when communicating with our participants. Be conscious about that they are from different countries, have different native languages and that they work at different knowit offices. In some cases, the culture differs a lot. Do not overlook anything and be as clear as possible.
 
 List of emails, in the order they are sent:
 
 ### Call for Presentations
 
-The first email we send is mostly aimed towards speakers, but it also works as a reminder for people to add **`dot.festival`** to their calendars. This is sent to the business areas Solutions, Experience and Connectivity. For the conference in 2023 it was even sent to Insight, and we wish to keep it this way.
-
-[sample cfp email]
+The first email we send is mostly aimed towards speakers, but it also works as a reminder for people to add **`dot.festival`** to their calendars.
 
 ### Call for presentations reminder
 
@@ -387,38 +387,27 @@ If there are not enough applications for sessions, we send out a reminder two we
 
 ### Your talk has been accepted
 
-Our goal is to send answers to CfP’s as soon as the program is set. We strive towards accepting at least one presentation per speaker.
-[sample cfp acceptance email]
+Our goal is to send answers to CFP's as soon as the program is set. We strive towards accepting at least one presentation per speaker.
 
-### Welcome to the &lt;conference&gt;! Register now!
+### Welcome to the &lt;conference&gt;! Register now
 
 If we have enough sessions for two days and have sent acceptation confirmations for them, it is time to send out information about participation registration, and that to as many business areas as possible
-
-[sample]
 
 ### Registration Confirmation
 
 This email confirms registration and is sent out to everyone, speakers included. The goal is both to inform in general and to make it clear that cancelling is not possible from here on out.
 
-[sample]
-
 ### Hotel accommodation
 
 The purpose of this dispatch is to inform about the accommodation including their contact information. Namely if a participant has a single room or a double room. If they have a double room, it should be conveyed who the room is shared with.
-
-[sample]
 
 ### Speaker information
 
 Information about what you should/could think about as a speaker. Sent two weeks before the conference.
 
-[sample]
-
 ### Just-in-time-info
 
 Some week before the conference we send out an email to all participants and speakers. One part will be repetition of information that has already been sent out and the other part is information that has been added, if any.
-
-[sample]
 
 ### Conference dinner
 
@@ -426,19 +415,11 @@ This information is sent when we have booked different restaurants for the dinne
 
 Another email is sent to the responsible person that clarifies if the restaurant will send an invoice or if someone in the group should pay with their credit or debit card.
 
-[sample]
-
 ### Evaluation
 
 The committee wants feedback to make a better conference next time. The purpose of this dispatch is just that and points to a form that a participant/speaker fills in.
 
-[sample]
-
-## Monitoring **`dot.festival`** (social media etc.)
-
-_[Placeholder]_
-
-**Creative Crew**
+## Creative Crew
 
 Creative Crew is a group from Knowit Experience Bergen and Knowit Objectnet in Oslo whose mission is to record conferences, internal company presentations and more. They also possess knowledge and material to enables them to send live. We never go out with information about that filming will take place before **`dot.festival`**. The reason for that is primarily to attract people to attend the conference physically.
 
@@ -450,7 +431,7 @@ Video example: [https://www.youtube.com/playlist?list=PLsq5f12DtrCk-D9Rjf7033uup
 
 The tools and services we have used for **`dot.festival`** has varied throughout the years. Their common requirement has been that they should be free to use.
 
-## The following are tools we have used recently:
+## The following are tools we have used recently
 
 | **Name**            | **Description**                                                                                                                                                                                                                                                                                                                | **Responsible/Authorized**                                                        | **Notes**                                                                                                                                                                                                                                                     |
 | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -458,19 +439,17 @@ The tools and services we have used for **`dot.festival`** has varied throughout
 | Slack               | For daily communication. This is separate and not knowit.slack.com that has been used before.                                                                                                                                                                                                                                  | Crippe                                                                            | Remember that the information is only visible for 90 days (for the free version of Slack). All information that needs to be saved needs to be moved/copied to other places.                                                                                   |
 | Teams               | For online meetings and to collaborate on documents.                                                                                                                                                                                                                                                                           | Crippe                                                                            | The related SharePoint-part is being updated right now. Thus, it is only for the committee                                                                                                                                                                    |
 | Google Docs         | Is used to collaborate on documents.                                                                                                                                                                                                                                                                                           |                                                                                   | Has more or less been replaced with Microsoft Teams.However, there are old documents left on this platform.                                                                                                                                                   |
-| Google SpreadSheets | Used for lists of speakers and participants, usually created automatically from Google Forms                                                                                                                                                                                                                                   | Different members.                                                                | During the years different approached have been made to be able to read from these lists. This is because we want to create a summary of a speaker’s/participant’s application choices in tailored e-mails.                                                   |
+| Google SpreadSheets | Used for lists of speakers and participants, usually created automatically from Google Forms                                                                                                                                                                                                                                   | Different members.                                                                | During the years different approached have been made to be able to read from these lists. This is because we want to create a summary of a speaker's/participant's application choices in tailored e-mails.                                                   |
 | Google Forms        | Is used for registration of participants and speakers/presentations.                                                                                                                                                                                                                                                           | Different members.                                                                | This creates (semi-automatically) a Google Sheets.                                                                                                                                                                                                            |
-| Mail                | Is mostly used for communication with external groups and not so much within the group. There is a distribution account ([dot.festival@knowit.eu](mailto:dot.festival@knowit.eu)) for everyone in the group. When we communicate externally, for instance with speakers and participants, we always send a cc to that address. | Jan-Henrik can administer [dot.festival@knowit.eu](mailto:dot.festival@knowit.eu) |
-| Shareit             | For files that must be saved over time. It can be photos, contracts, budgets etc.Here are files that everyone can access, along with the folder Organizers, who is only for committee members.                                                                                                                                 | Crippe                                                                            | The current location is planned to be remade into a better place for new and old participants/stakeholders.Shareit is Knowit’s official place for saving/sharing documents. There should be enough information here to understand what **`dot.festival`** is. |
-| GitHub              | Used to maintain [https://dot.knowit.eu](https://dot.knowit.eu)                                                                                                                                                                                                                                                                | Different members.                                                                |
+| Mail                | Is mostly used for communication with external groups and not so much within the group. There is a distribution account ([dot.festival@knowit.eu](mailto:dot.festival@knowit.eu)) for everyone in the group. When we communicate externally, for instance with speakers and participants, we always send a cc to that address. | Jan-Henrik can administer [dot.festival@knowit.eu](mailto:dot.festival@knowit.eu) |                                                                                                                                                                                                                                                               |
+| Shareit             | For files that must be saved over time. It can be photos, contracts, budgets etc.Here are files that everyone can access, along with the folder Organizers, who is only for committee members.                                                                                                                                 | Crippe                                                                            | The current location is planned to be remade into a better place for new and old participants/stakeholders.Shareit is Knowit's official place for saving/sharing documents. There should be enough information here to understand what **`dot.festival`** is. |
+| GitHub              | Used to maintain [https://dot.knowit.eu](https://dot.knowit.eu)                                                                                                                                                                                                                                                                | Different members.                                                                |                                                                                                                                                                                                                                                               |
 
 We have tried using both EPiServer and [https://konferanse.knowit.no](https://konferanse.knowit.no) earlier, but it has not really been for us.
 
 ## Website
 
 We use our website for general information but mainly to show the program. The web has historically been one of the tasks that has taken a lot of time to maintain. This is partly because the tools have been of varying quality and partly because information periodically has changed a lot.
-
-[Tech]
 
 ## Invoice recipient
 
@@ -494,10 +473,8 @@ The committee compiles the invoicing data. It should consist of the following:
 
 - First and last name of the participants
 - The complete Knowit company name (including company suffix like AB, AS etc...)
-- The Knowit company’s country and city
+- The Knowit company's country and city
 - The sum of what the participant should pay, excluding VAT.
-
-Sample: [**`dot.festival`** 2021 - fakturaunderlag deltagare - 20211119.xlsx](https://knowit.sharepoint.com/:x:/r/sites/Proj-**`dot.festival`**/Shared%20Documents/General/The%20book%20of%20**`dot.festival`**/Samples/**`dot.festival`**%202021%20-%20fakturaunderlag%20deltagare%20-%2020211119.xlsx?d=w5bc3e6d6c64441edb8b4c0f4b9f516e0&csf=1&web=1&e=QT1kIa)
 
 ## Activities to arrange **`dot.festival`**
 
@@ -505,14 +482,14 @@ Sample: [**`dot.festival`** 2021 - fakturaunderlag deltagare - 20211119.xlsx](ht
 | -------- | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------- |
 | 1        | Clearence to start **`dot.festival`**                                                | The first step in the arrangement is to get a green light for starting **`dot.festival`**.                                                                                                                                                                                                                                                                                                                                                             | Member, supporter/main manager                        |
 | 2        | Start-up meeting (video)                                                             | The agenda of the first meeting should be to evaluate the following:Who can join and engage in the committee, also how much they can contribute?Where should the conference be held?When?                                                                                                                                                                                                                                                              | Members                                               |
-| 3        | Produce theme and design                                                             | If the theme and the design of **`dot.festival`** is considered early in planning, it enables the ability to include **`dot.festival`**’s graphical elements in the early dispatches regarding the conference for speakers and participants.                                                                                                                                                                                                           | Graphic designer                                      |
+| 3        | Produce theme and design                                                             | If the theme and the design of **`dot.festival`** is considered early in planning, it enables the ability to include **`dot.festival`**'s graphical elements in the early dispatches regarding the conference for speakers and participants.                                                                                                                                                                                                           | Graphic designer                                      |
 | 4        | Request for quotations from conference facilities.                                   | Determine which hotels that are of interest and begin requesting quotations from themAt this stage, we should also decide which Knowit-company will be the invoice recipient.It is highly likely that this task will cause a lot of back forth in communication and decisions with some hotels.                                                                                                                                                        | Member                                                |
 | 5        | Compile hotel quotations responses                                                   | Create a compilation of all quotation responses from the hotels so that we have a comprehension of which hotels are suitable for us. It is important that cancellation of the reservation 1 month prior to the event with no cancellation fees is possible.Choose 2-4 hotels to visit.                                                                                                                                                                 | Member                                                |
 | 6        | Visit conference facilities                                                          | Do the locations fullfill the requirements we have? Is the gut-feeling good?                                                                                                                                                                                                                                                                                                                                                                           | Members                                               |
 | 7        | Decide charge per participant, conference facility and sign a contract               | The committee decides the location of **`dot.festival`**, and the charge per participant. We might have to involve the person responsible for supplier contract.It is also beneficial to keep the supporter in this type of mail thread.                                                                                                                                                                                                               | Members, supplier manager (signs contract), supporter |
 | 8        | Start preparing [https://dot.knowit.eu](https://dot.knowit.eu)                       | Archive last year's website so that it can be viewed if needed.                                                                                                                                                                                                                                                                                                                                                                                        | Member                                                |
-| 9        | Compile and send out Call for Presentations-mail                                     | Mail should preferably go out to the entirety of Knowit. Be meticulous with what is written in the email. Especially the part that concerns the charge per participant. You cannot be clear enough with conveying that it is up to each company to pay this fee. Verify that the new site is up and that the CfP-text practically is the same in its start page. We should be able to forward participants that might have not gotten the email there. | Members, PR-department                                |
-| 10       | Reminder activities for CfP                                                          | Experience says that we will have to remind colleagues to send in presentations. We need around 45 to create a program that can fill two days.We can take help from the PR-department to send out a reminder email, but first we can try per company. We also talk about it in company meetings, in shared chats etc.                                                                                                                                  | Members                                               |
+| 9        | Compile and send out Call for Presentations-mail                                     | Mail should preferably go out to the entirety of Knowit. Be meticulous with what is written in the email. Especially the part that concerns the charge per participant. You cannot be clear enough with conveying that it is up to each company to pay this fee. Verify that the new site is up and that the CFP-text practically is the same in its start page. We should be able to forward participants that might have not gotten the email there. | Members, PR-department                                |
+| 10       | Reminder activities for CFP                                                          | Experience says that we will have to remind colleagues to send in presentations. We need around 45 to create a program that can fill two days.We can take help from the PR-department to send out a reminder email, but first we can try per company. We also talk about it in company meetings, in shared chats etc.                                                                                                                                  | Members                                               |
 | 11       | IRL-meeting to set the program and accept the presentations.                         | A much-appreciated activity where we meet and set the program together. The meeting is held at the Knowit office in the city where **`dot.festival`** is hosted.The rule is that at least one presentation per speaker should be approved. If two presentations are too similar, both speakers can be contacted to check if they can agree on one presentation or divide the subject.                                                                  | Members                                               |
 | 12       | Compile and dispatch “Your talk has been accepted”                                   | The mails dispatched are tailored for each speaker.Here you can program your way to a solution and use google sheets directly. Alternatively, the necessary data to compose each mail can be exported.Important to bcc [dot.festival@knowit.eu](mailto:dot.festival@knowit.eu), since some speakers later will search for this mail (and might even claim that they have not received it). In these cases, it is good that anyone can resend it.       | Members                                               |
 | 13       | Change to participant registration at [https://dot.knowit.eu](https://dot.knowit.eu) | Practically the same text that will be mailed out (Welcome to the &lt;conference&gt;! Register now!).                                                                                                                                                                                                                                                                                                                                                  | Members                                               |
@@ -536,7 +513,7 @@ Sample: [**`dot.festival`** 2021 - fakturaunderlag deltagare - 20211119.xlsx](ht
 
 ## History
 
-The idea of holding a conference “by developers, for developers” arose sometime in August 2012 within Knowit Objectnet in Norway. It was important that the conference’s title make clear that the conference was by and for developers; thus, Knowit Developer.
+The idea of holding a conference “by developers, for developers” arose sometime in August 2012 within Knowit Objectnet in Norway. It was important that the conference's title make clear that the conference was by and for developers; thus, Knowit Developer.
 
 The word "Summit" was added quite undramatically; its use may have been inspired by the "Colorado Software Summit". The target group for the conference was the passionate system developers from Knowit, especially within the Java- and .NET-platforms. The goal was that as many of the participants as possible would also be speakers—preferably all. With this arrangement, it also became clear that no external speakers would be invited.
 
