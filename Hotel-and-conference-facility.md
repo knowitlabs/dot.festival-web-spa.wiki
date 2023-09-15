@@ -4,6 +4,9 @@ Hotel rooms for one night are included in the charge and are only allowed for th
 
 By default, a participant shares a hotel room with a colleague. This is a way to encourage social interaction and makes the conference less costly. It is possible for the participant to choose a single room at an additional cost. That additional cost is debited beyond the charge per participant and is added to the invoice sent to the company where the participant works.
 
+![image](https://github.com/knowitlabs/dot.festival-web-spa/assets/1714029/7e35c05e-535c-4f1e-8fd9-67676502d485)
+
+
 ## Geographical location
 
 - The facility should be close to a central station for trains and have good commuting options to/from flights. Generally, Knowit recommends travelling restrictively and preferably by train.
@@ -162,3 +165,5 @@ The days following up to the conference become increasingly intense. Here are th
 8. Table where name tags, t-shirts etc. can be placed
 9. Some hotels have a display close to the reception/entrance where they show what is happening at the hotel. This information needs to be synced with the hotel, i.e., text, logo, and other graphical components.
 10. If drink-tickets will be used before the dinner it needs to be synced with the hotel. What do they look like and what drinks can they be exchanged with?
+
+![image](https://github.com/knowitlabs/dot.festival-web-spa/assets/1714029/75b76f9c-9794-4a40-83d0-aea2ff1d1feb)
