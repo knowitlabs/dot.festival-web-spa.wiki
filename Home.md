@@ -18,4 +18,4 @@ Update the document so carefully that after reading it through, you should be ab
 
 The ambition is for **`dot.festival`** to be held annually along with hosting it in various locations. The conferences usually begins on a Friday during midday and proceeds until Saturday evening. But this can change from year to year.
 
-[![previous conference](http://img.youtube.com/vi/0BvVNkHdQUo/152.jpg)](http://www.youtube.com/watch?v=0BvVNkHdQUo "Previous conference")
+[![previous conference](http://img.youtube.com/vi/0BvVNkHdQUo/0.jpg)](http://www.youtube.com/watch?v=0BvVNkHdQUo "Previous conference")
