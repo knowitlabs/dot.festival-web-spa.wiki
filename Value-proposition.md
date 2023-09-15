@@ -18,7 +18,7 @@ Join us for the 10th edition of the annual **`dot.festival`** in the picturesque
 - **Networking Extravaganza**: Forge connections with Knowit professionals from across geographies. Share ideas, strategies, and experiences that transcend borders and enrich your professional network.
 - **Practical Insights**: Gain practical insights and hands-on skills to stay ahead in the ever-evolving landscape. Elevate your career with actionable takeaways from our expert speakers and workshop facilitators.
 - **Inspirational Keynotes**: Be inspired by industry leaders and visionaries who have shaped the field. Discover new perspectives and paradigms that will redefine your approach to work.
-- **Cultural Exchange**: Experience the unique blend of Nordic, German, Polish, and Norwegian cultures in one of Europe's most vibrant cities. Explore Oslo's rich history and stunning landscapes during your stay.
+- **Cultural Exchange**: Experience the unique blend of Nordic, German and Polish cultures in one of Europe's most vibrant cities. Explore Oslo's rich history and stunning landscapes during your stay.
 - **Community Building**: Strengthen the bonds within the Knowit family. Share your experiences, challenges, and triumphs with colleagues who understand your journey.
 
 Join us at **`dot.festival`** and connect the dots that unlock innovation, collaboration, and growth. Together, we will shape the future.
