@@ -2,7 +2,7 @@
 
 This document serves two purposes; firstly, to explain what **`dot.festival`** is and secondly to describe how the conference is planned and executed from the beginning to the end.
 
-This document should be perceived as an https://github.com/knowitlabs/dot.festival-web-spa/wiki/Home/_editinternal asset and is aimed towards the people involved in planning **`dot.festival`**.
+This document should be perceived as an internal asset and is aimed towards the people involved in planning **`dot.festival`**.
 
 If mentioned without context, the term participant used throughout the document describes people participating in the conference, even speakers.
 
