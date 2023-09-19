@@ -1,3 +1,12 @@
+**Table of Contents**
+
+   * [At different restaurants](#at-different-restaurants)
+   * [Here are some things to consider and prepare for](#here-are-some-things-to-consider-and-prepare-for)
+      * [At the conference facility](#at-the-conference-facility)
+   * [Contributions](#contributions)
+   * [Career](#career)
+
+<!-- Created by https://github.com/ekalinin/github-markdown-toc -->
 
 The Friday evening dinner is one of the most appreciated **`dot.festival`**-activities. Historically it has been done in two ways; either as a common dinner at the conference facility, or with people divided into smaller groups at different restaurants.
 
