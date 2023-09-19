@@ -1,5 +1,14 @@
 # The Book of **`dot.festival`**
 
+**Table of Contents**
+
+* [The Book of <strong>dot.festival</strong>](#the-book-of-dotfestival)
+   * [What is <strong>dot.festival</strong>?](#what-is-dotfestival)
+   * [Videos from previous conferences](#videos-from-previous-conferences)
+   * [Contributions](#contributions)
+   * [Career](#career)
+
+
 This document serves two purposes; firstly, to explain what **`dot.festival`** is and secondly to describe how the conference is planned and executed from the beginning to the end.
 
 This document should be perceived as an internal asset and is aimed towards the people involved in planning **`dot.festival`**.
