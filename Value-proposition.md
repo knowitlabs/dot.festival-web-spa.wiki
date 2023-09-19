@@ -26,15 +26,6 @@ Join us for the 10th edition of the annual **`dot.festival`** in the picturesque
 - **Contribute to Knowit's Success**: Your participation in **`dot.festival`** contributes to Knowit's success. By gaining new skills and insights, you become a more valuable asset to the company, helping Knowit maintain its position as a leader in tech and design.
 - **Career Advancement**: Investing in your professional growth at **`dot.festival`** can lead to career advancement opportunities. Showcase your commitment to excellence and stand out as a consultant who is well-versed in both design and tech.
 - **Professional Growth**: **`dot.festival`** is an investment in your professional growth. The knowledge and connections you acquire will empower you to take on more challenging projects, deliver exceptional results, and advance your career.
-<!--
-
-### Why Designers Should Attend **`dot.festival`**
-
-- **Design Trends and Best Practices**: Stay at the forefront of design trends and industry best practices. Attend specialized workshops and talks that dive deep into graphic design, interaction design, and service design, equipping you with the latest tools and techniques.
-- **Client-Centric Design**: Learn how to create client-centric designs that align with business goals. Gain insights from client perspectives and discover how design can drive sales, enhance user experiences, and increase client satisfaction.
-- **Hands-On Workshops**: Participate in hands-on workshops where you can apply design concepts in real-world scenarios. Practical experience is invaluable for designers looking to hone their skills and create tangible results.
-- **International Design Insights**: **`dot.festival`** attracts participants from diverse cultural backgrounds. Gain international design insights and broaden your horizons by understanding how design is approached in different regions.
--->
 
 Join us at **`dot.festival`** and connect the dots that unlock innovation, collaboration, and growth. Immerse yourself in a world of tech, design excellence, innovation, and collaboration. Be part of a community that celebrates the intersection of design and technology, and unlock new possibilities for your career. Together, we will shape the future.
 
