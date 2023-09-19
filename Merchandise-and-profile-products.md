@@ -1,3 +1,18 @@
+**Table of Contents**
+
+* [Here is a list of items that are relevant](#here-is-a-list-of-items-that-are-relevant)
+   * [T-Shirt](#t-shirt)
+   * [Signs](#signs)
+   * [Name tags](#name-tags)
+   * [Drink-ticket](#drink-ticket)
+   * [Conference boxes](#conference-boxes)
+   * [Decals](#decals)
+   * [Coffee mugs](#coffee-mugs)
+   * [Role-ups and posters](#role-ups-and-posters)
+   * [Contributions](#contributions)
+   * [Career](#career)
+
+
 Posters and name tags are examples of things we must have at the conference. There are also other promotional items that encourages acknowledging **`dot.festival`** and Knowit.
 
 # Here is a list of items that are relevant
