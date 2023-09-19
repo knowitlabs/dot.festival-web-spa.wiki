@@ -1,3 +1,21 @@
+**Table of Contents**
+
+   * [Committee members](#committee-members)
+   * [Trainees and volunteers](#trainees-and-volunteers)
+   * [Graphic designer](#graphic-designer)
+   * [Administration](#administration)
+   * [Supporter and financial manager](#supporter-and-financial-manager)
+   * [Contract manager](#contract-manager)
+      * [Recurring meetings](#recurring-meetings)
+      * [Time reporting](#time-reporting)
+      * [Budget](#budget)
+         * [Venue and hotels](#venue-and-hotels)
+         * [Printing and profile products](#printing-and-profile-products)
+         * [Shooting](#shooting)
+   * [Contributions](#contributions)
+   * [Career](#career)
+
+
 ## Committee members
 
 The conference committee consists of individuals from different Knowit-companies. There are no rules that decide who is allowed to join the committee; new members are always welcome to engage! You are expected to be engaged and to be driven to create a conference you would like to attend yourself.
