@@ -1,3 +1,19 @@
+**Table of Contents**
+
+   * [Call for Presentations](#call-for-presentations)
+   * [Call for presentations reminder](#call-for-presentations-reminder)
+   * [Your talk has been accepted](#your-talk-has-been-accepted)
+   * [Welcome to the &lt;conference&gt;! Register now](#welcome-to-the-conference-register-now)
+   * [Registration Confirmation](#registration-confirmation)
+   * [Hotel accommodation](#hotel-accommodation)
+   * [Speaker information](#speaker-information)
+   * [Just-in-time-info](#just-in-time-info)
+   * [Conference dinner](#conference-dinner)
+   * [Evaluation](#evaluation)
+   * [Contributions](#contributions)
+   * [Career](#career)
+
+
 Sending emails is an important part of the conference. Two of our mails are dispatched to a greater part of Knowit and this is the PR-departments responsibility. Here it is important to ensure that is reaches at least three of four business areas, but preferably to the entire Knowit group at the same time.
 
 > There is no such thing as being too clear when communicating with our participants. Be conscious about that they are from different countries, have different native languages and that they work at different knowit offices. In some cases, the culture differs a lot. Do not overlook anything and be as clear as possible.
