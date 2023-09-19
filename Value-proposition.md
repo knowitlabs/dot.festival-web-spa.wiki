@@ -2,6 +2,13 @@
 
 > Unlocking Synergy, Elevating Expertise, Celebrating a Decade of Excellence
 
+**Table of Contents**
+
+   * [Why Attend <strong>dot.festival</strong>?](#why-attend-dotfestival)
+   * [Contributions](#contributions)
+   * [Career](#career)
+
+
 Join us for the 10th edition of the annual **`dot.festival`** in the picturesque city of Oslo, Norway, as we bring together the brightest minds and talents from Knowit's Nordic, German, and Polish teams. At **`dot.festival`,** we are more than just consultants; we are the architects of innovation, design, and collaboration.
 
 ![IMG_0529](https://github.com/knowitlabs/dot.festival-web-spa/assets/1714029/020e35c4-33bf-4b97-b37b-71f8d39e7c8f)
