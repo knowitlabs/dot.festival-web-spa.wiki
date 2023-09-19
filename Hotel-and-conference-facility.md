@@ -1,3 +1,42 @@
+**Table of Contents**
+
+   * [Geographical location](#geographical-location)
+   * [Quotation request](#quotation-request)
+      * [Date](#date)
+      * [Times](#times)
+      * [VAT](#vat)
+      * [Number of participants](#number-of-participants)
+      * [Conference rooms](#conference-rooms)
+      * [Lunches](#lunches)
+      * [Lunch serving](#lunch-serving)
+      * [Dinner](#dinner)
+      * [Fika](#fika)
+      * [Hotel rooms](#hotel-rooms)
+      * [Cancellation](#cancellation)
+      * [Microphones](#microphones)
+      * [Standing pulpit/standing table](#standing-pulpitstanding-table)
+      * [Internet](#internet)
+      * [Validity for quotation](#validity-for-quotation)
+      * [Company contact information](#company-contact-information)
+      * [Extended stay](#extended-stay)
+   * [Other hotel information](#other-hotel-information)
+      * [Check- in](#check--in)
+      * [Check-out](#check-out)
+      * [Luggage storage](#luggage-storage)
+      * [Key cards](#key-cards)
+      * [Interior](#interior)
+      * [Floor plan](#floor-plan)
+      * [Connection to projectors](#connection-to-projectors)
+      * [Power outlets](#power-outlets)
+      * [Other activities at the hotel](#other-activities-at-the-hotel)
+   * [Choosing conference facility](#choosing-conference-facility)
+      * [Keep track of last day to cancel](#keep-track-of-last-day-to-cancel)
+      * [The days following up to the conference](#the-days-following-up-to-the-conference)
+   * [Contributions](#contributions)
+   * [Career](#career)
+
+
+
 The factors weighed into choosing a facility are their supply of hotel rooms, quality of conference facility, geographical location, and price.
 
 Hotel rooms for one night are included in the charge and are only allowed for the participants that must travel. If the participant wishes to extend their stay at the hotel, they generally can, supposing they pay for the extra charges that implies.
