@@ -18,7 +18,3 @@ At Knowit, we recognize the challenges and hesitations surrounding attendance at
   * **Objective**: Stress the international perspective gained at `dot.festival` and its positive influence on Knowit's Nordic presence.
   * **Mandate Statement**: Position `dot.festival` as a key driver for expanding Knowit's reach, attracting Nordic clients, and solidifying the company's reputation as a thought leader in the industry.
 
-5. **ROI Measurement and Strategic Planning**:
-  * **Objective**: Commit to providing comprehensive ROI measurement and strategic insights.
-  * **Mandate Statement**: Assure local management of our commitment to data-driven decision-making, with detailed measurements showcasing the direct impact of `dot.festival` on sales, client satisfaction, and long-term strategic planning.
-
