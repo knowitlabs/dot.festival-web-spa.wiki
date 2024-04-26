@@ -44,11 +44,47 @@ This email confirms registration and is sent out to everyone, speakers included.
 
 The purpose of this dispatch is to inform about the accommodation including their contact information. Namely if a participant has a single room or a double room. If they have a double room, it should be conveyed who the room is shared with.
 
-## Speaker information
+## JIT for speakers
 
 Information about what you should/could think about as a speaker. Sent two weeks before the conference.
 
-## Just-in-time-info
+Example:
+
+```
+Welcome, Speakers!
+
+Excited to have you on board for **`dot.festival`**! Let's dive into some practical information!
+
+General practicalities:
+
+1. **Stay Connected:**
+   - There is WiFi throughout the entire venue, both at Rebel and Knowit HQ. 
+
+2. **Tech Check & Backup Plans:**
+   - Arrive at least 10 minutes before your talk so you can test all presentation equipment, including microphones, projectors, and connectivity. Have backup copies of your slides and materials stored locally in case of network issues.
+
+3. **Help desk**
+   - There will be a stand at the venues where you can ask for help with any issue!
+
+Presentation practicalities:
+
+1. **Live Social Listening:**
+   - Set up social media monitoring tools or dedicated hashtags to track conversations related to your topic. Stay alert to audience questions, comments, and emerging trends that you can incorporate on-the-fly.
+
+2. **Demo Preparation:**
+   - If showcasing demos or prototypes, rehearse transitions and troubleshooting steps in advance. Anticipate potential technical challenges and have workaround solutions prepared to minimize disruptions.
+
+3. **Post-Presentation Follow-Up:**
+   - Plan to share additional resources, references, or contact information with interested audience members after your talk. Use QR codes or dedicated landing pages for easy access to supplementary materials.
+
+4. **Stay Agile & Calm:**
+    - Embrace the dynamic nature of live presentations and stay adaptable to unexpected changes or audience reactions. Maintain a calm demeanor and confidently navigate any curveballs that come your way.
+
+By embracing these practical tips, you'll be well-equipped to deliver a dynamic and engaging presentation that leaves a lasting impression on our **`dot.festival`** audience. Wishing you all the best for a successful talk!
+
+```
+
+## JIT for participants
 
 Some week before the conference we send out an email to all participants and speakers. One part will be repetition of information that has already been sent out and the other part is information that has been added, if any.
 
