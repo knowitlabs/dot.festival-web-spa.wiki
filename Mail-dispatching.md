@@ -63,8 +63,8 @@ General practicalities:
 2. **Tech Check & Backup Plans:**
    - Arrive at least 10 minutes before your talk so you can test all presentation equipment, including microphones, projectors, and connectivity. Have backup copies of your slides and materials stored locally in case of network issues.
 
-3. **Help desk**
-   - There will be a stand at the venues where you can ask for help with any issue!
+3. **Help Desk Assistance:**
+   - Need assistance or have questions during the event? Look out for our help desk stands located at the venues. Our friendly staff will be on hand to assist you with any queries or concerns you may have.
 
 Presentation practicalities:
 
@@ -87,6 +87,56 @@ By embracing these practical tips, you'll be well-equipped to deliver a dynamic 
 ## JIT for participants
 
 Some week before the conference we send out an email to all participants and speakers. One part will be repetition of information that has already been sent out and the other part is information that has been added, if any.
+
+Example:
+
+```
+Subject: Essential Information for **`dot.festival`** Attendees: Prepare for an Engaging Experience!
+
+Dear **`dot.festival`** Participants,
+
+As the excitement builds for the upcoming **`dot.festival`**, we want to ensure you're fully prepared to make the most of your experience at our event. Here are some practical tips and important information to help you navigate the conference smoothly:
+
+**General Practicalities:**
+
+1. **Stay Connected:**
+   - WiFi will be available throughout the entire venue, both at Rebel and Knowit HQ. Feel free to connect your devices and stay connected to the online world for updates and networking opportunities.
+
+2. **Tech Check & Backup Plans:**
+   - Arrive early to give yourself time to familiarize yourself with the venue layout.
+
+3. **Help Desk Assistance:**
+   - Need assistance or have questions during the event? Look out for our help desk stands located at the venues. Our friendly staff will be on hand to assist you with any queries or concerns you may have.
+
+**Engagement Opportunities:**
+
+1. **Live Social Interaction:**
+   - Join the conversation on social media using the official event hashtags. Share your thoughts, insights, and experiences with fellow attendees and speakers. It's a great way to connect and stay engaged throughout the conference.
+
+2. **Interactive Sessions & Demos:**
+   - Take advantage of the interactive sessions and live demos happening throughout the event. Engage with speakers, ask questions, and participate in hands-on activities to enhance your learning experience.
+
+3. **Networking & Follow-Up:**
+   - Don't miss out on the networking opportunities available at **`dot.festival`**. Exchange contact information with fellow participants, connect on professional networking platforms, and follow up with speakers or exhibitors after the event to continue the conversation.
+
+**Stay Informed & Flexible:**
+
+1. **Event Updates:**
+   - Keep an eye out for any updates or announcements during the conference. Check the event app, website, or information boards for the latest schedule changes, session updates, or special announcements. See the program on the website: https://dot.knowit.eu/program, or use the app: https://dot-festival-2024-oslo.sessionize.com. [Display QR code]
+
+2. **Adaptability:**
+   - Embrace the dynamic nature of live events and be open to exploring unexpected opportunities that may arise. Stay flexible with your schedule and be willing to adjust your plans based on your interests and the flow of the conference.
+
+3. **Enjoy the Experience:**
+   - Most importantly, relax and enjoy the experience! **`dot.festival`** is a unique opportunity to learn, connect, and be inspired. Soak in the knowledge, engage with fellow participants, and make the most of every moment.
+
+We're thrilled to have you join us for **`dot.festival`** and look forward to seeing you there! If you have any further questions or need assistance, don't hesitate to reach out to our team.
+
+Warm regards,
+
+Alexander Vassbotn Røyne-Helgesen
+**`dot.festival`** committee
+```
 
 ## Conference dinner
 
