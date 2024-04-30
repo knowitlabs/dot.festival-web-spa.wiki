@@ -53,6 +53,10 @@ Welcome, Speakers!
 
 Excited to have you on board for **`dot.festival`**! Let's dive into some practical information!
 
+**Workshops**
+
+Remember to sign up for the workshops: https://6g52rc80nij.typeform.com/to/QX8mR3o8. It's important to register to guarantee a spot! It will also let the workshop holders know how many participants they will get.
+
 General practicalities:
 
 1. **Stay Connected:**
