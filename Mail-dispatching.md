@@ -95,6 +95,10 @@ Dear **`dot.festival`** Participants,
 
 As the excitement builds for the upcoming **`dot.festival`**, we want to ensure you're fully prepared to make the most of your experience at our event. Here are some practical tips and important information to help you navigate the conference smoothly:
 
+**Workshops**
+
+Remember to sign up for the workshops: https://6g52rc80nij.typeform.com/to/QX8mR3o8. It's important to register to guarantee a spot! It will also let the workshop holders know how many participants they will get.
+
 **General Practicalities:**
 
 1. **Stay Connected:**
