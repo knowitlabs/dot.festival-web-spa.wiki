@@ -1,17 +1,15 @@
 **Table of Contents**
 
-   * [Call for Presentations](#call-for-presentations)
-   * [Call for presentations reminder](#call-for-presentations-reminder)
-   * [Your talk has been accepted](#your-talk-has-been-accepted)
-   * [Welcome to the &lt;conference&gt;! Register now](#welcome-to-the-conference-register-now)
-   * [Registration Confirmation](#registration-confirmation)
-   * [Hotel accommodation](#hotel-accommodation)
-   * [Speaker information](#speaker-information)
-   * [Just-in-time-info](#just-in-time-info)
-   * [Conference dinner](#conference-dinner)
-   * [Evaluation](#evaluation)
-   * [Contributions](#contributions)
-   * [Career](#career)
+- [Call for Presentations](#call-for-presentations)
+- [Call for presentations reminder](#call-for-presentations-reminder)
+- [Your talk has been accepted](#your-talk-has-been-accepted)
+- [Welcome to the \<conference\>! Register now](#welcome-to-the-conference-register-now)
+- [Registration Confirmation](#registration-confirmation)
+- [Hotel accommodation](#hotel-accommodation)
+- [JIT for speakers](#jit-for-speakers)
+- [JIT for participants](#jit-for-participants)
+- [Conference dinner](#conference-dinner)
+- [Evaluation](#evaluation)
 
 
 Sending emails is an important part of the conference. Two of our mails are dispatched to a greater part of Knowit and this is the PR-departments responsibility. Here it is important to ensure that is reaches at least three of four business areas, but preferably to the entire Knowit group at the same time.
